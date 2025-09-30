@@ -7,7 +7,23 @@ import (
 	"errors"
 )
 
-func HashPassword(password string) (string, error) {
+type Service struct {
+	repo *Repository
+}
+
+func NewService(repo *Repository) *Service {
+	return &Service{repo: repo}
+}
+
+func (s *Service) Create(p *Person) error {
+	return s.repo.Create(p)
+}
+
+func (s *Service) GetPersonPasswordByEmail(email string) (string, error) {
+	return s.repo.GetPersonPasswordByEmail(email)
+}
+
+func (s *Service) HashPassword(password string) (string, error) {
 	salt := make([]byte, 16)
 	_, err := rand.Read(salt)
 	if err != nil {
@@ -20,7 +36,7 @@ func HashPassword(password string) (string, error) {
 	return base64.StdEncoding.EncodeToString(salt) + ":" + base64.StdEncoding.EncodeToString(hash), nil
 }
 
-func VerifyPassword(stored, password string) (bool, error) {
+func (s *Service) VerifyPassword(stored, password string) (bool, error) {
 	parts := [2]string{}
 	sep := -1
 	for i, c := range stored {

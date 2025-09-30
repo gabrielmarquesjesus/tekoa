@@ -1,26 +1,34 @@
 package shared
 
 import (
-	"database/sql"
+	"log"
+
+	"github.com/golang-migrate/migrate"
+	"github.com/golang-migrate/migrate/database/postgres"
+	_ "github.com/golang-migrate/migrate/source/file"
+	_ "github.com/lib/pq"
 )
 
-func RunMigrations(db *sql.DB) error {
-	queries := []string{
+func RunMigrations() error {
+	db := GetDB()
 
-		`CREATE TABLE IF NOT EXISTS person (
-			id SERIAL PRIMARY KEY,
-			name TEXT NOT NULL,
-			surname VARCHAR NOT NULL,
-			email VARCHAR NOT NULL UNIQUE,
-			password VARCHAR NOT NULL,
-			birthday DATE NOT NULL,
-			status SMALLINT NOT NULL
-		)`,
+	driver, err := postgres.WithInstance(db, &postgres.Config{})
+	if err != nil {
+		log.Fatalf("could not start postgres driver: %v", err)
 	}
-	for _, q := range queries {
-		if _, err := db.Exec(q); err != nil {
-			return err
-		}
+
+	m, err := migrate.NewWithDatabaseInstance(
+		"file://migrations",
+		"postgres", driver,
+	)
+	if err != nil {
+		return err
 	}
+
+	if err := m.Up(); err != nil && err != migrate.ErrNoChange {
+		return err
+	}
+
+	log.Println("migrations applied successfully")
 	return nil
 }
