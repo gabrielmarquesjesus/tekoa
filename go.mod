@@ -9,6 +9,8 @@ require (
 	github.com/lib/pq v1.10.9 // for PostgreSQL driver
 )
 
+require github.com/google/uuid v1.6.0
+
 require (
 	github.com/Microsoft/go-winio v0.6.2 // indirect
 	github.com/containerd/errdefs v1.0.0 // indirect

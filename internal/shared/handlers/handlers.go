@@ -17,6 +17,7 @@ func NewHandlers(services *services.Services, mux *http.ServeMux) *Handlers {
 	postHandler := post.NewHandler(services.PostService)
 
 	personHandler.RegisterRoutes(mux)
+	postHandler.RegisterRoutes(mux)
 
 	return &Handlers{
 		PersonHandler: personHandler,

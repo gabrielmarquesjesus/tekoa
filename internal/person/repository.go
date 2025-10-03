@@ -33,12 +33,12 @@ func (repo *Repository) Create(p *Person) error {
 	return err
 }
 
-func (repo *Repository) GetPersonPasswordByEmail(email string) (string, error) {
-	var storedHash string
-	row := repo.db.QueryRow("SELECT password FROM person WHERE email = $1", email)
-	if err := row.Scan(&storedHash); err != nil {
-		return "", err
+func (repo *Repository) GetPersonByEmail(email string) (Person, error) {
+	row := repo.db.QueryRow("SELECT id, password FROM person WHERE email = $1", email)
+	person := Person{}
+	if err := row.Scan(&person.ID, &person.Password); err != nil {
+		return Person{}, err
 	}
 
-	return storedHash, nil
+	return person, nil
 }

@@ -19,8 +19,8 @@ func (s *Service) Create(p *Person) error {
 	return s.repo.Create(p)
 }
 
-func (s *Service) GetPersonPasswordByEmail(email string) (string, error) {
-	return s.repo.GetPersonPasswordByEmail(email)
+func (s *Service) GetPersonByEmail(email string) (Person, error) {
+	return s.repo.GetPersonByEmail(email)
 }
 
 func (s *Service) HashPassword(password string) (string, error) {

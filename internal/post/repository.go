@@ -26,19 +26,17 @@ func NewRepository() *Repository {
 }
 
 func (r *Repository) Create(post *Post) error {
-	sql := fmt.Sprintf("INSERT INTO %s (%s, %s, %s, %s, %s)",
-		TABLE, CONTENT, CATEGORY, CREATE_TIME, CREATOR_ID, GROUP_ID)
-	sql += " VALUES ($1, $2, $3, $4, $5)"
+	sql := fmt.Sprintf("INSERT INTO %s (%s, %s, %s, %s)",
+		TABLE, CONTENT, CATEGORY, CREATE_TIME, CREATOR_ID)
+	sql += " VALUES ($1, $2, $3, $4) RETURNING ID"
 
-	result, err := r.db.Exec(sql, post.Content, post.Category, post.CreateTime, post.CreatorID, post.GroupID)
+	row := r.db.QueryRow(sql, post.Content, post.Category, post.CreateTime, post.CreatorID)
+	if err := row.Err(); err != nil {
+		return err
+	}
+	err := row.Scan(&post.ID)
 	if err != nil {
 		return err
 	}
-
-	id, err := result.LastInsertId()
-	if err != nil {
-		return err
-	}
-	post.ID = int(id)
 	return nil
 }

@@ -2,7 +2,9 @@ package person
 
 import (
 	"encoding/json"
+	"fmt"
 	"net/http"
+	"tekoa/internal/shared/logger"
 )
 
 type Handler struct {
@@ -16,20 +18,36 @@ func NewHandler(service *Service) *Handler {
 func (h *Handler) RegisterHandler(w http.ResponseWriter, r *http.Request) {
 	if r.Method != http.MethodPost {
 		http.Error(w, "method not allowed", http.StatusMethodNotAllowed)
+		logger.Logger.Error("Method not allowed", "method", r.Method)
 		return
 	}
 	var req PersonRegisterRequest
 	if err := json.NewDecoder(r.Body).Decode(&req); err != nil {
 		http.Error(w, "invalid request body", http.StatusBadRequest)
+		logger.Logger.Error("Invalid request body", "error", err)
 		return
 	}
 	if req.Name == "" || req.Surname == "" || req.Email == "" || req.Password == "" || req.Birthday == "" {
 		http.Error(w, "missing required fields", http.StatusBadRequest)
+		logger.Logger.Error("Missing required fields", "fields", []string{"name", "surname", "email", "password", "birthday"})
 		return
 	}
+
+	person, err := h.service.GetPersonByEmail(req.Email)
+	if err != nil {
+		logger.Logger.Error("Error getting person credentials", "error", err)
+	}
+
+	if person.Password != "" {
+		http.Error(w, "person already exists", http.StatusConflict)
+		logger.Logger.Error("Person already exists", "email", req.Email)
+		return
+	}
+
 	hash, err := h.service.HashPassword(req.Password)
 	if err != nil {
 		http.Error(w, "error encrypting password", http.StatusInternalServerError)
+		logger.Logger.Error("Error encrypting password", "error", err)
 		return
 	}
 
@@ -43,6 +61,7 @@ func (h *Handler) RegisterHandler(w http.ResponseWriter, r *http.Request) {
 	}
 	if err := h.service.Create(p); err != nil {
 		http.Error(w, "error creating person", http.StatusInternalServerError)
+		logger.Logger.Error("Error creating person", "error", err)
 		return
 	}
 	w.WriteHeader(http.StatusCreated)
@@ -51,7 +70,7 @@ func (h *Handler) RegisterHandler(w http.ResponseWriter, r *http.Request) {
 
 func (h *Handler) LoginHandler(w http.ResponseWriter, r *http.Request) {
 	if r.Method != http.MethodPost {
-		http.Error(w, "method not allowed", http.StatusMethodNotAllowed)
+		http.Error(w, "method not allowed: "+r.Method, http.StatusMethodNotAllowed)
 		return
 	}
 	var req PersonLoginRequest
@@ -59,16 +78,16 @@ func (h *Handler) LoginHandler(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, "invalid request body", http.StatusBadRequest)
 		return
 	}
-	storedHash, err := h.service.GetPersonPasswordByEmail(req.Email)
+	person, err := h.service.GetPersonByEmail(req.Email)
 	if err != nil {
 		http.Error(w, "invalid credentials", http.StatusUnauthorized)
 		return
 	}
-	ok, err := h.service.VerifyPassword(storedHash, req.Password)
+	ok, err := h.service.VerifyPassword(person.Password, req.Password)
 	if err != nil || !ok {
 		http.Error(w, "invalid credentials", http.StatusUnauthorized)
 		return
 	}
 	w.WriteHeader(http.StatusOK)
-	json.NewEncoder(w).Encode(map[string]string{"message": "login successful"})
+	json.NewEncoder(w).Encode(map[string]string{"message": "login successful", "id": fmt.Sprint(person.ID)})
 }

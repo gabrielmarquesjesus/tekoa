@@ -1,0 +1,59 @@
+{"time":"2025-10-03T14:14:38.225966997-03:00","level":"ERROR","msg":"DB connection error","error":"parse \"postgres://postgres:123456@localhost:5433s/tekoa?sslmode=disable\": invalid port \":5433s\" after host"}
+{"time":"2025-10-03T14:15:05.599133734-03:00","level":"ERROR","msg":"DB connection error","error":"parse \"postgres://postgres:123456@localhost:5433s/tekoa?sslmode=disable\": invalid port \":5433s\" after host"}
+{"time":"2025-10-03T14:17:26.216850342-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T14:25:24.453629192-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T14:34:55.138155234-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T14:36:27.348468429-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T14:48:51.626575242-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T14:48:53.722873486-03:00","level":"ERROR","msg":"Error creating person","error":"pq: duplicate key value violates unique constraint \"person_email_key\""}
+{"time":"2025-10-03T14:50:36.432122952-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T14:50:49.750162902-03:00","level":"ERROR","msg":"Person already exists","email":"gmarquescontato0@gmail.com"}
+{"time":"2025-10-03T14:51:22.10868586-03:00","level":"ERROR","msg":"Person already exists","email":"gmarquescontato0@gmail.com"}
+{"time":"2025-10-03T14:51:58.875308785-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T14:52:01.110695608-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-03T14:53:17.014908397-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T14:53:19.185108502-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-03T14:53:30.307067652-03:00","level":"ERROR","msg":"Person already exists","email":"gmarquescontato1@gmail.com"}
+{"time":"2025-10-03T15:22:04.58956284-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T15:24:34.620430084-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T15:26:32.963521685-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T15:26:37.896281152-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"request Content-Type isn't multipart/form-data"}
+{"time":"2025-10-03T15:29:06.382764761-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T15:29:17.204736245-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"request Content-Type isn't multipart/form-data"}
+{"time":"2025-10-03T15:29:36.970614919-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T15:29:45.250412073-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"no multipart boundary param in Content-Type"}
+{"time":"2025-10-03T15:32:36.644451195-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"request Content-Type isn't multipart/form-data"}
+{"time":"2025-10-03T15:32:54.622308127-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"request Content-Type isn't multipart/form-data"}
+{"time":"2025-10-03T15:34:22.950935521-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"request Content-Type isn't multipart/form-data"}
+{"time":"2025-10-03T15:34:57.759616567-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"request Content-Type isn't multipart/form-data"}
+{"time":"2025-10-03T15:35:36.186598973-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"request Content-Type isn't multipart/form-data"}
+{"time":"2025-10-03T16:47:55.956100899-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"request Content-Type isn't multipart/form-data"}
+{"time":"2025-10-03T16:48:59.589093373-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"request Content-Type isn't multipart/form-data"}
+{"time":"2025-10-03T16:50:24.908464873-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
+{"time":"2025-10-03T16:52:32.960820016-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T16:52:35.55011076-03:00","level":"ERROR","msg":"Error creating file:","!BADKEY":"open uploads/98c08587-9e34-4045-a58f-8588032b81d0.jpg: no such file or directory"}
+{"time":"2025-10-03T16:54:12.311391983-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T16:54:14.308370322-03:00","level":"INFO","msg":"File saved successfully at:","!BADKEY":"uploads/99ca24ac-fd02-4611-b29e-1e8143cad046.jpg"}
+{"time":"2025-10-03T16:54:14.30844138-03:00","level":"ERROR","msg":"Error converting group_id to int64:","!BADKEY":"strconv.ParseInt: parsing \"\": invalid syntax"}
+{"time":"2025-10-03T17:02:26.267688269-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T17:02:36.904306762-03:00","level":"ERROR","msg":"Error converting group_id to int64:","!BADKEY":"strconv.ParseInt: parsing \"\": invalid syntax"}
+{"time":"2025-10-03T17:03:11.751235567-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T17:03:55.028145283-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T17:03:56.521263145-03:00","level":"ERROR","msg":"Error creating person:","!BADKEY":"pq: insert or update on table \"post\" violates foreign key constraint \"post_creator_id_fkey\""}
+{"time":"2025-10-03T17:04:40.994393983-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T17:04:42.455832025-03:00","level":"ERROR","msg":"Error creating person:","!BADKEY":"pq: insert or update on table \"post\" violates foreign key constraint \"post_group_id_fkey\""}
+{"time":"2025-10-03T17:04:53.298597871-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T17:04:54.519069446-03:00","level":"ERROR","msg":"Error creating person:","!BADKEY":"pq: insert or update on table \"post\" violates foreign key constraint \"post_group_id_fkey\""}
+{"time":"2025-10-03T17:05:07.596727425-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T17:05:08.658249033-03:00","level":"ERROR","msg":"Error creating person:","!BADKEY":"pq: insert or update on table \"post\" violates foreign key constraint \"post_group_id_fkey\""}
+{"time":"2025-10-03T17:05:30.78821441-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T17:05:32.48994125-03:00","level":"INFO","msg":"File saved successfully at:","!BADKEY":"uploads/6f16a0c8-d244-4601-af6c-0c870cec3949.jpg"}
+{"time":"2025-10-03T17:48:22.957713324-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T17:52:48.673342225-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
+{"time":"2025-10-03T17:54:55.138708826-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T17:55:07.5999522-03:00","level":"ERROR","msg":"Error converting creator_id to int64:","!BADKEY":"strconv.ParseInt: parsing \"\": invalid syntax"}
+{"time":"2025-10-03T17:56:13.962310893-03:00","level":"ERROR","msg":"Error creating person:","!BADKEY":"pq: INSERT has more target columns than expressions"}
+{"time":"2025-10-03T17:56:40.800423503-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T17:56:46.117626246-03:00","level":"ERROR","msg":"Error creating person:","!BADKEY":"LastInsertId is not supported by this driver"}
+{"time":"2025-10-03T17:57:52.051011816-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-03T17:57:55.470657458-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}

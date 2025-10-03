@@ -7,10 +7,12 @@ import (
 func ConfigCors(next http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		allowedOrigins := map[string]bool{
-			"http://localhost:5173":     true,
-			"http://192.168.93.83:5173": true,
-			"http://172.18.0.1:5173":    true,
-			"http://172.17.0.1:5173":    true,
+			"https://localhost:5174":      true,
+			"https://localhost:5173":      true,
+			"https://192.168.93.83:5174":  true,
+			"https://192.168.93.83:5173":  true,
+			"https://192.168.18.124:5174": true,
+			"https://192.168.18.124:5173": true,
 		}
 		origin := r.Header.Get("Origin")
 		if allowedOrigins[origin] {
