@@ -1,6 +1,7 @@
 package post
 
 import (
+	"fmt"
 	"io"
 	"mime/multipart"
 	"os"
@@ -22,6 +23,14 @@ func NewService(repo *Repository) *Service {
 
 func (s *Service) Create(post *Post) error {
 	return s.repository.Create(post)
+}
+
+func (s *Service) CreateImagePost(imagePost *ImagePost) error {
+	return s.repository.CreateImagePost(imagePost)
+}
+
+func (s *Service) GetAllSimple() ([]SimplePost, error) {
+	return s.repository.GetAllSimplePost()
 }
 
 func (s *Service) UploadImage(postId int64, imageFile multipart.File, header *multipart.FileHeader) error {
@@ -52,12 +61,15 @@ func (s *Service) UploadImage(postId int64, imageFile multipart.File, header *mu
 		return err
 	}
 
-	logger.Logger.Info("File saved successfully at:", filePath)
-	// imagePost := &ImagePost{
-	// 	PostID: int64(postId),
-	// 	Path:   filePath,
-	// }
-	//s.CreateImagePost(imagePost)
+	imagePost := &ImagePost{
+		PostID: int64(postId),
+		Path:   filePath,
+	}
+	fmt.Println(postId)
+	err = s.CreateImagePost(imagePost)
+	if err != nil {
+		logger.Logger.Error("Error saving image post to database:", err)
+	}
 
 	return nil
 }

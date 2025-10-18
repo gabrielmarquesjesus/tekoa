@@ -56,21 +56,20 @@ func (h *Handler) CreateHandler(w http.ResponseWriter, r *http.Request) {
 	imageFile, header, err := r.FormFile("image")
 	if err != nil {
 		logger.Logger.Error("Error retrieving image file:", err)
-		http.Error(w, "Error retrieving file", http.StatusBadRequest)
-		return
-	}
-	err = h.service.UploadImage(post.CreatorID, imageFile, header)
-	if err != nil {
-		logger.Logger.Error("Error to upload image file:", err)
-		http.Error(w, "Error to upload image file:", http.StatusInternalServerError)
-		return
+	} else if imageFile != nil {
+		err = h.service.UploadImage(post.ID, imageFile, header)
+		if err != nil {
+			logger.Logger.Error("Error to upload image file:", err)
+			http.Error(w, "Error to upload image file:", http.StatusInternalServerError)
+			return
+		}
 	}
 
 	w.WriteHeader(http.StatusCreated)
-	json.NewEncoder(w).Encode(map[string]string{"message": "person registered"})
+	json.NewEncoder(w).Encode(map[string]string{"message": "post created successfully"})
 }
 
-func (s *Service) ServeImageHandler(w http.ResponseWriter, r *http.Request) {
+func (h *Handler) ServeImageHandler(w http.ResponseWriter, r *http.Request) {
 	filePath := r.URL.Query().Get("filepath")
 	if filePath == "" {
 		logger.Logger.Error("filePath is required")
@@ -100,4 +99,19 @@ func (s *Service) ServeImageHandler(w http.ResponseWriter, r *http.Request) {
 		logger.Logger.Error("Error serving file:", "error", err)
 		http.Error(w, "Error serving file", http.StatusInternalServerError)
 	}
+}
+
+func (h *Handler) GetAllSimpleHandler(w http.ResponseWriter, r *http.Request) {
+	if r.Method != http.MethodGet {
+		http.Error(w, "method not allowed", http.StatusMethodNotAllowed)
+		return
+	}
+	posts, err := h.service.GetAllSimple()
+	if err != nil {
+		logger.Logger.Error("Error getting posts:", "error", err)
+		http.Error(w, "error getting posts", http.StatusInternalServerError)
+		return
+	}
+	w.Header().Set("Content-Type", "application/json")
+	json.NewEncoder(w).Encode(posts)
 }

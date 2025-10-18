@@ -25,19 +25,11 @@ type PostGroup struct {
 	Category  int16
 }
 
-type PostResponse struct {
-	ID         int64       `json:"id"`
-	Content    string      `json:"content"`
-	Category   Category    `json:"category"`
-	CreateTime string      `json:"create_time"`
-	CreatorID  int64       `json:"creator_id"`
-	GroupID    int64       `json:"group_id"`
-	Images     []ImagePost `json:"images"`
-}
-
-type SimplePostCreateReq struct {
-	Content   string   `json:"content"`
-	Category  Category `json:"category"`
-	GroupID   int64    `json:"group_id"`
-	CreatorID int64    `json:"creator_id"`
+type SimplePost struct {
+	ID          int64    `json:"id"`
+	Content     string   `json:"content"`
+	Category    Category `json:"category"`
+	CreateTime  string   `json:"create_time"`
+	CreatorName string   `json:"creator_name"`
+	ImagePath   string   `json:"image_path"`
 }

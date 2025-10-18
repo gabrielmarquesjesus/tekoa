@@ -18,9 +18,9 @@ func ConnectDB() error {
 	var err error
 	once.Do(func() {
 		user := GetEnv("DB_USER", "postgres")
-		pass := GetEnv("DB_PASS", "123456")
+		pass := GetEnv("DB_PASS", "postgres")
 		host := GetEnv("DB_HOST", "localhost")
-		port := GetEnv("DB_PORT", "5433")
+		port := GetEnv("DB_PORT", "5432")
 		dbname := GetEnv("DB_NAME", "tekoa")
 		sslmode := GetEnv("DB_SSLMODE", "disable")
 		connStr := fmt.Sprintf("postgres://%s:%s@%s:%s/%s?sslmode=%s", user, pass, host, port, dbname, sslmode)

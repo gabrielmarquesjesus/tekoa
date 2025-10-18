@@ -57,3 +57,62 @@
 {"time":"2025-10-03T17:56:46.117626246-03:00","level":"ERROR","msg":"Error creating person:","!BADKEY":"LastInsertId is not supported by this driver"}
 {"time":"2025-10-03T17:57:52.051011816-03:00","level":"INFO","msg":"Server listening on :8080"}
 {"time":"2025-10-03T17:57:55.470657458-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
+{"time":"2025-10-04T15:07:47.7097448-03:00","level":"ERROR","msg":"DB connection error","error":"dial tcp [::1]:5433: connectex: No connection could be made because the target machine actively refused it."}
+{"time":"2025-10-04T15:12:04.593775-03:00","level":"ERROR","msg":"DB connection error","error":"pq: password authentication failed for user \"postgres\""}
+{"time":"2025-10-04T15:20:32.1294557-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T15:29:42.3302907-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T15:48:07.6570824-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-04T15:50:00.7834498-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T15:50:07.1011072-03:00","level":"ERROR","msg":"Person already exists","email":"gmarquescontato0@gmail.com"}
+{"time":"2025-10-04T15:50:11.3035318-03:00","level":"ERROR","msg":"Person already exists","email":"gmarquescontato0@gmail.com"}
+{"time":"2025-10-04T15:50:40.7630531-03:00","level":"INFO","msg":"File saved successfully at:","!BADKEY":"uploads\\697fff71-35f6-488c-9f80-888334a70ad1.jpg"}
+{"time":"2025-10-04T15:51:05.2528639-03:00","level":"INFO","msg":"File saved successfully at:","!BADKEY":"uploads\\b2153dd5-b10c-4a49-a13d-08dee9cd86b4.jpg"}
+{"time":"2025-10-04T15:56:34.970937-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T15:56:40.7701067-03:00","level":"ERROR","msg":"Error saving image post to database:","!BADKEY":"pq: INSERT has more expressions than target columns"}
+{"time":"2025-10-04T15:57:23.4633024-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T16:08:18.6484063-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T16:09:08.9643719-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T16:22:15.0273076-03:00","level":"ERROR","msg":"filePath is required"}
+{"time":"2025-10-04T16:22:15.0304974-03:00","level":"ERROR","msg":"File not found:","error":"open : The system cannot find the file specified."}
+{"time":"2025-10-04T16:22:42.4256227-03:00","level":"ERROR","msg":"filePath is required"}
+{"time":"2025-10-04T16:22:42.4263976-03:00","level":"ERROR","msg":"File not found:","error":"open : The system cannot find the file specified."}
+{"time":"2025-10-04T16:27:33.3673643-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
+{"time":"2025-10-04T16:27:48.2894749-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
+{"time":"2025-10-04T16:30:22.7517213-03:00","level":"ERROR","msg":"Error saving image post to database:","!BADKEY":"pq: insert or update on table \"image_post\" violates foreign key constraint \"image_post_post_id_fkey\""}
+{"time":"2025-10-04T16:32:28.3427587-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T16:32:37.2327257-03:00","level":"ERROR","msg":"Error saving image post to database:","!BADKEY":"pq: insert or update on table \"image_post\" violates foreign key constraint \"image_post_post_id_fkey\""}
+{"time":"2025-10-04T16:33:32.0549149-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T16:33:57.0637899-03:00","level":"ERROR","msg":"Error saving image post to database:","!BADKEY":"pq: insert or update on table \"image_post\" violates foreign key constraint \"image_post_post_id_fkey\""}
+{"time":"2025-10-04T16:34:45.936767-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T16:36:38.1027202-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T16:36:48.1272623-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
+{"time":"2025-10-04T16:38:30.1871513-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T16:42:23.294512-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T16:52:00.139912-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-04T16:52:07.4661425-03:00","level":"ERROR","msg":"Person already exists","email":"gmarquescontato2@gmail.com"}
+{"time":"2025-10-04T16:52:10.1456725-03:00","level":"ERROR","msg":"Person already exists","email":"gmarquescontato2@gmail.com"}
+{"time":"2025-10-04T16:52:15.6469131-03:00","level":"ERROR","msg":"Person already exists","email":"gmarquescontato2@gmail.com"}
+{"time":"2025-10-04T16:52:33.5384105-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
+{"time":"2025-10-04T17:10:44.595067-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-04T17:12:23.5993784-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
+{"time":"2025-10-04T17:13:12.382212-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
+{"time":"2025-10-04T17:17:16.588874-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\33a3ac98-5ed9-4a86-bd10-c3a22525e0a1.jpg: The system cannot find the file specified."}
+{"time":"2025-10-04T17:19:38.5654719-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-04T17:20:23.584633-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-04T18:42:24.1451853-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
+{"time":"2025-10-04T23:39:00.8325557-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-11T11:13:13.3226557-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-11T11:13:14.8884684-03:00","level":"ERROR","msg":"Person already exists","email":"lucasdanielmendes1234@gmail.com"}
+{"time":"2025-10-12T11:31:37.7954778-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-12T11:31:45.6648896-03:00","level":"ERROR","msg":"Person already exists","email":"gmarquescontato1@gmail.com"}
+{"time":"2025-10-12T11:37:16.4085907-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-10-12T11:37:25.4565336-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-12T11:38:37.9117718-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-12T11:38:37.92425-03:00","level":"ERROR","msg":"Person already exists","email":"gmarquescontato6@gmail.com"}
+{"time":"2025-10-12T11:38:46.2399665-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-12T11:42:22.7218243-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-12T11:43:05.1879046-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-12T11:43:26.4851756-03:00","level":"ERROR","msg":"Error getting person credentials","error":"sql: no rows in result set"}
+{"time":"2025-10-12T12:09:08.8871008-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
+{"time":"2025-10-12T14:28:26.6731598-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
+{"time":"2025-10-16T20:49:03.5592399-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}

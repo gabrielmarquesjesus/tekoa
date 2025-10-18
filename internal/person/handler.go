@@ -4,6 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"net/http"
+	"strings"
 	"tekoa/internal/shared/logger"
 )
 
@@ -23,31 +24,33 @@ func (h *Handler) RegisterHandler(w http.ResponseWriter, r *http.Request) {
 	}
 	var req PersonRegisterRequest
 	if err := json.NewDecoder(r.Body).Decode(&req); err != nil {
-		http.Error(w, "invalid request body", http.StatusBadRequest)
 		logger.Logger.Error("Invalid request body", "error", err)
+		http.Error(w, "invalid request body", http.StatusBadRequest)
 		return
 	}
 	if req.Name == "" || req.Surname == "" || req.Email == "" || req.Password == "" || req.Birthday == "" {
-		http.Error(w, "missing required fields", http.StatusBadRequest)
 		logger.Logger.Error("Missing required fields", "fields", []string{"name", "surname", "email", "password", "birthday"})
+		http.Error(w, "missing required fields", http.StatusBadRequest)
 		return
 	}
 
 	person, err := h.service.GetPersonByEmail(req.Email)
 	if err != nil {
 		logger.Logger.Error("Error getting person credentials", "error", err)
-	}
-
-	if person.Password != "" {
-		http.Error(w, "person already exists", http.StatusConflict)
+		if !strings.Contains(err.Error(), "no rows") {
+			http.Error(w, "Error getting person credentials", http.StatusConflict)
+			return
+		}
+	} else if person.Password != "" {
 		logger.Logger.Error("Person already exists", "email", req.Email)
+		http.Error(w, "person already exists", http.StatusConflict)
 		return
 	}
 
 	hash, err := h.service.HashPassword(req.Password)
 	if err != nil {
-		http.Error(w, "error encrypting password", http.StatusInternalServerError)
 		logger.Logger.Error("Error encrypting password", "error", err)
+		http.Error(w, "error encrypting password", http.StatusInternalServerError)
 		return
 	}
 
@@ -60,8 +63,8 @@ func (h *Handler) RegisterHandler(w http.ResponseWriter, r *http.Request) {
 		Status:   req.Status,
 	}
 	if err := h.service.Create(p); err != nil {
-		http.Error(w, "error creating person", http.StatusInternalServerError)
 		logger.Logger.Error("Error creating person", "error", err)
+		http.Error(w, "error creating person", http.StatusInternalServerError)
 		return
 	}
 	w.WriteHeader(http.StatusCreated)

@@ -13,6 +13,8 @@ func ConfigCors(next http.Handler) http.Handler {
 			"https://192.168.93.83:5173":  true,
 			"https://192.168.18.124:5174": true,
 			"https://192.168.18.124:5173": true,
+			"https://192.168.18.63:5174":  true,
+			"https://192.168.18.63:5173":  true,
 		}
 		origin := r.Header.Get("Origin")
 		if allowedOrigins[origin] {
