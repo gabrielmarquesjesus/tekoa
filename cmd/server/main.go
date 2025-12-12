@@ -20,18 +20,13 @@ func main() {
 		return
 	}
 
-	if err := shared.RunMigrations(); err != nil {
-		logger.Logger.Error("Migration error", "error", err)
-		return
-	}
-
 	mux := http.NewServeMux()
 
 	repos := repositories.NewRepositories()
 	services := services.NewServices(repos)
 	handlers.NewHandlers(services, mux)
 
-	addr := shared.GetServerAddr()
+	addr := ":" + shared.Env.Api_port
 
 	corsHandler := shared.ConfigCors(mux)
 	logger.Logger.Info(fmt.Sprintf("Server listening on %s", addr))

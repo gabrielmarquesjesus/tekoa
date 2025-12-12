@@ -1,2 +1,4 @@
 .env 
 logs
+go.mod
+go.sum

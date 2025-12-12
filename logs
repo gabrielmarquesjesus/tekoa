@@ -116,3 +116,32 @@
 {"time":"2025-10-12T12:09:08.8871008-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
 {"time":"2025-10-12T14:28:26.6731598-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
 {"time":"2025-10-16T20:49:03.5592399-03:00","level":"ERROR","msg":"Error retrieving image file:","!BADKEY":"http: no such file"}
+{"time":"2025-11-15T20:55:17.3628858-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\e2ae4dfe-a7c7-41e6-91de-04e0a237108c.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.5966297-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\d77e756d-8750-42f6-b3ce-f14a28fe5a9b.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.5973668-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\13c51aec-0961-454c-81ee-f1cb624b17eb.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.5978896-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\a2b81a67-cc80-4601-b6e2-9bf0e7f4a2b8.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.598363-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\00df0165-37ab-45c5-824b-1a93ca75d2fc.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.5993228-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\2731e391-b2fc-4c22-815b-1088a155e01c.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.5999102-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\17268544-82e2-4c16-b831-7fc25e76bb6e.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6004257-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\f479d15b-1281-47d3-82c0-67f488fd7acf.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6024189-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\e0650a4a-c659-452a-9b47-5bf0332df5ba.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6024189-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\df7ca46f-6704-4596-91ca-2e4aeec12ab6.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6036929-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\ae0b91c9-17a7-4ca4-8f5b-4d47873b81f6.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6041398-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\ba10fd89-eb61-4880-bec2-d767ff3242a6.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6059647-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\962a26a1-6ef9-413a-9e68-7203df526b33.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6062523-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\13341982-fe31-4e74-a8ef-828a575d5350.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6062523-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\85256d0f-5c3c-4089-980d-2831d778e986.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6064579-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\c7cc892c-b19b-4e27-9f71-13c70febe79a.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6082574-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\86624a6a-c09f-464b-b74c-26b4ae02f8c5.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6083732-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\cb7e93b8-ecdc-4158-9360-e70de797d438.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6089758-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\19d7ede2-68ed-4bec-ae6d-fae7b0da9d94.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6111199-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\a337ff0b-2d37-49dc-bf55-4f9ac9331b30.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6122595-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\f84742cc-eb3e-4bef-b392-ca7583c494eb.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6131181-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\95f5258e-57c4-41ac-bf9d-167d9fb838d1.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6131181-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\25ebe32d-3280-438b-ab03-850969da14ad.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.614203-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\e78acc42-0757-43bc-a447-76e6f225f578.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6149313-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\6937d6e0-b3b8-466f-92c3-b34b8688eb51.jpg: The system cannot find the file specified."}
+{"time":"2025-11-15T20:55:17.6149313-03:00","level":"ERROR","msg":"File not found:","error":"open uploads\\5516ab6c-38ca-4b05-af71-4a98eb0372f4.jpg: The system cannot find the file specified."}
+{"time":"2025-12-11T21:11:00.459518-03:00","level":"INFO","msg":"Carregando variáveis de ambiente"}
+{"time":"2025-12-11T21:11:00.4792377-03:00","level":"INFO","msg":"Todas as variáveis de ambiente carregadas."}
+{"time":"2025-12-11T21:11:00.6098479-03:00","level":"INFO","msg":"Server listening on :8080"}

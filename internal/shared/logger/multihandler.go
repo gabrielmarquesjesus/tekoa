@@ -24,7 +24,6 @@ func (m *MultiHandler) Enabled(ctx context.Context, level slog.Level) bool {
 
 func (m *MultiHandler) Handle(ctx context.Context, r slog.Record) error {
 	for _, h := range m.handlers {
-		// precisamos clonar o record porque ele é consumido
 		_ = h.Handle(ctx, r.Clone())
 	}
 	return nil
