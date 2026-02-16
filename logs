@@ -145,3 +145,21 @@
 {"time":"2025-12-11T21:11:00.459518-03:00","level":"INFO","msg":"Carregando variáveis de ambiente"}
 {"time":"2025-12-11T21:11:00.4792377-03:00","level":"INFO","msg":"Todas as variáveis de ambiente carregadas."}
 {"time":"2025-12-11T21:11:00.6098479-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-12-18T21:04:12.274822-03:00","level":"INFO","msg":"Carregando variáveis de ambiente"}
+{"time":"2025-12-18T21:04:12.2928412-03:00","level":"INFO","msg":"Todas as variáveis de ambiente carregadas."}
+{"time":"2025-12-18T21:04:12.5325554-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-12-18T21:29:55.435303-03:00","level":"INFO","msg":"Carregando variáveis de ambiente"}
+{"time":"2025-12-18T21:29:55.4550549-03:00","level":"INFO","msg":"Todas as variáveis de ambiente carregadas."}
+{"time":"2025-12-18T21:29:55.6190026-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-12-18T21:34:23.8422782-03:00","level":"INFO","msg":"Carregando variáveis de ambiente"}
+{"time":"2025-12-18T21:34:23.8592998-03:00","level":"INFO","msg":"Todas as variáveis de ambiente carregadas."}
+{"time":"2025-12-18T21:34:23.9616103-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2025-12-18T21:34:42.7444083-03:00","level":"INFO","msg":"Carregando variáveis de ambiente"}
+{"time":"2025-12-18T21:34:42.7654196-03:00","level":"INFO","msg":"Todas as variáveis de ambiente carregadas."}
+{"time":"2025-12-18T21:34:42.8573393-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2026-02-08T17:26:21.5858594-03:00","level":"INFO","msg":"Carregando variáveis de ambiente"}
+{"time":"2026-02-08T17:26:21.6083154-03:00","level":"INFO","msg":"Todas as variáveis de ambiente carregadas."}
+{"time":"2026-02-08T17:26:21.9523212-03:00","level":"INFO","msg":"Server listening on :8080"}
+{"time":"2026-02-08T17:35:32.0634618-03:00","level":"INFO","msg":"Carregando variáveis de ambiente"}
+{"time":"2026-02-08T17:35:32.0820048-03:00","level":"INFO","msg":"Todas as variáveis de ambiente carregadas."}
+{"time":"2026-02-08T17:35:32.170452-03:00","level":"INFO","msg":"Server listening on :8080"}

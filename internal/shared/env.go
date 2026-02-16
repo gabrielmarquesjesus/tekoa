@@ -34,6 +34,7 @@ func LoadEnv() {
 
 func validate() {
 	required := map[string]string{
+		"API_PORT":   Env.Api_port,
 		"DB_HOST":    Env.Db_host,
 		"DB_PORT":    Env.Db_port,
 		"DB_USER":    Env.Db_user,
@@ -44,7 +45,7 @@ func validate() {
 
 	for key, value := range required {
 		if value == "" {
-			logger.Logger.Error(fmt.Sprintf("Variável de ambiente obrigatória não definida: %s", key), nil)
+			logger.Logger.Error(fmt.Sprintf("Variável de ambiente obrigatória não definida: %s, error", key), "error", nil)
 			panic(fmt.Sprintf("Variável de ambiente obrigatória não definida: %s", key))
 		}
 	}

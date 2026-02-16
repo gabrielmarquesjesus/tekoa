@@ -30,7 +30,7 @@ func main() {
 
 	corsHandler := shared.ConfigCors(mux)
 	logger.Logger.Info(fmt.Sprintf("Server listening on %s", addr))
-	if err := http.ListenAndServe(addr, corsHandler); err != nil {
+	if err := http.ListenAndServeTLS(addr, "C:/Users/gmarq/rede_social/certs/192.168.93.83+1.pem", "C:/Users/gmarq/rede_social/certs/192.168.93.83+1-key.pem", corsHandler); err != nil {
 		log.Fatalf("Server error: %v", err)
 		logger.Logger.Error(fmt.Sprintf("Server error: %v", err))
 	}
